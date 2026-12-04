@@ -1,0 +1,294 @@
+{
+ "key": "c756330f",
+ "stars": 6,
+ "contributions": 51,
+ "repos": 11,
+ "followers": 2,
+ "languages": [
+  [
+   "Kotlin",
+   747867
+  ],
+  [
+   "TypeScript",
+   459271
+  ],
+  [
+   "Python",
+   81852
+  ],
+  [
+   "Dart",
+   56621
+  ],
+  [
+   "JavaScript",
+   31134
+  ],
+  [
+   "HTML",
+   29224
+  ],
+  [
+   "CSS",
+   26031
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 4,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 3
+ },
+ "pins": [
+  {
+   "name": "Acropad",
+   "url": "https://github.com/Ccropiropi/Acropad",
+   "text": "Lightweight, local-first markdown note-taking desktop application built with Flutter and Rust.",
+   "fork": false,
+   "stars": 1,
+   "language": "Dart",
+   "topics": [
+    "desktop",
+    "flutter",
+    "local-first",
+    "markdown",
+    "notes",
+    "rust"
+   ]
+  },
+  {
+   "name": "Acto_sphere",
+   "url": "https://github.com/Ccropiropi/Acto_sphere",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "gridfiti-time-display",
+   "url": "https://github.com/Ccropiropi/gridfiti-time-display",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "gridfiti-time-display",
+   "url": "https://github.com/Ccropiropi/gridfiti-time-display",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "INKSUR",
+   "url": "https://github.com/Ccropiropi/INKSUR",
+   "text": "survival",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Acto_sphere",
+   "url": "https://github.com/Ccropiropi/Acto_sphere",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Acropad",
+   "url": "https://github.com/Ccropiropi/Acropad",
+   "text": "Lightweight, local-first markdown note-taking desktop application built with Flutter and Rust.",
+   "fork": false,
+   "stars": 1,
+   "language": "Dart",
+   "topics": [
+    "desktop",
+    "flutter",
+    "local-first",
+    "markdown",
+    "notes",
+    "rust"
+   ]
+  },
+  {
+   "name": "tlvp_test-low-version-project",
+   "url": "https://github.com/Ccropiropi/tlvp_test-low-version-project",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Ccropiropi",
+   "url": "https://github.com/Ccropiropi/Ccropiropi",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "static",
+   "url": "https://github.com/Ccropiropi/static",
+   "text": "my static web",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "shell",
+   "url": "https://github.com/Ccropiropi/shell",
+   "text": "A fluid, morphing shell for your Linux desktop",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "niri",
+   "url": "https://github.com/Ccropiropi/niri",
+   "text": "A scrollable-tiling Wayland compositor.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Udigsu9dohd9uf",
+   "url": "https://github.com/Ccropiropi/Udigsu9dohd9uf",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "pancasila-compass",
+   "url": "https://github.com/Ccropiropi/pancasila-compass",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ]
+}
