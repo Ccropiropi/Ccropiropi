@@ -1,7 +1,7 @@
 {
- "key": "dc7e4076",
+ "key": "8026a1fb",
  "stars": 6,
- "contributions": 52,
+ "contributions": 53,
  "repos": 11,
  "followers": 2,
  "languages": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 5,
     "day": 4,
     "today": true
    },
@@ -165,21 +165,30 @@
    ]
   },
   {
-   "name": "Acto_sphere",
-   "url": "https://github.com/Ccropiropi/Acto_sphere",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "Python",
+   "name": "niri",
+   "url": "https://github.com/Ccropiropi/niri",
+   "text": "A scrollable-tiling Wayland compositor.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
-   "name": "gridfiti-time-display",
-   "url": "https://github.com/Ccropiropi/gridfiti-time-display",
-   "text": "",
+   "name": "shell",
+   "url": "https://github.com/Ccropiropi/shell",
+   "text": "A fluid, morphing shell for your Linux desktop",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "static",
+   "url": "https://github.com/Ccropiropi/static",
+   "text": "my static web",
    "fork": false,
-   "stars": 2,
-   "language": "TypeScript",
+   "stars": 0,
+   "language": "HTML",
    "topics": []
   }
  ],
