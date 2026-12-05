@@ -1,5 +1,5 @@
 {
- "key": "8026a1fb",
+ "key": "cd12aeda",
  "stars": 6,
  "contributions": 53,
  "repos": 11,
@@ -138,9 +138,13 @@
    {
     "c": 5,
     "day": 4,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 5,
+    "today": true
+   }
   ]
  ],
  "streak": {
