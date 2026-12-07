@@ -1,5 +1,5 @@
 {
- "key": "fd170e1a",
+ "key": "4a031af9",
  "stars": 6,
  "contributions": 53,
  "repos": 11,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
