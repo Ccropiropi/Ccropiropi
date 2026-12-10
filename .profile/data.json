@@ -1,6 +1,6 @@
 {
- "key": "80244fe1",
- "stars": 6,
+ "key": "d0085b5e",
+ "stars": 7,
  "contributions": 53,
  "repos": 11,
  "followers": 2,
@@ -149,7 +149,7 @@
    "url": "https://github.com/Ccropiropi/Acropad",
    "text": "Lightweight, local-first markdown note-taking desktop application built with Flutter and Rust.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Dart",
    "topics": [
     "desktop",
@@ -190,6 +190,22 @@
  ],
  "all": [
   {
+   "name": "Acropad",
+   "url": "https://github.com/Ccropiropi/Acropad",
+   "text": "Lightweight, local-first markdown note-taking desktop application built with Flutter and Rust.",
+   "fork": false,
+   "stars": 2,
+   "language": "Dart",
+   "topics": [
+    "desktop",
+    "flutter",
+    "local-first",
+    "markdown",
+    "notes",
+    "rust"
+   ]
+  },
+  {
    "name": "gridfiti-time-display",
    "url": "https://github.com/Ccropiropi/gridfiti-time-display",
    "text": "",
@@ -215,22 +231,6 @@
    "stars": 1,
    "language": "Python",
    "topics": []
-  },
-  {
-   "name": "Acropad",
-   "url": "https://github.com/Ccropiropi/Acropad",
-   "text": "Lightweight, local-first markdown note-taking desktop application built with Flutter and Rust.",
-   "fork": false,
-   "stars": 1,
-   "language": "Dart",
-   "topics": [
-    "desktop",
-    "flutter",
-    "local-first",
-    "markdown",
-    "notes",
-    "rust"
-   ]
   },
   {
    "name": "tlvp_test-low-version-project",
