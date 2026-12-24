@@ -2,7 +2,7 @@
   "version": 1,
   "login": "Ccropiropi",
   "seed": "#4285F4",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
@@ -25,10 +25,19 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "",
+    "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
     "avatarShape": "pill",
-    "chips": []
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Earth"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
+      }
+    ]
   },
   "about": {
     "title": "About me",
@@ -39,7 +48,11 @@
       },
       {
         "icon": "code",
-        "label": "Mostly Backend"
+        "label": "Mostly frontend"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
       }
     ]
   },
@@ -47,8 +60,12 @@
     "title": "Tech stack",
     "groups": [
       {
-        "title": "Languages",
+        "title": "Main",
         "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
           {
             "icon": "brand:react",
             "label": "React"
@@ -56,22 +73,6 @@
           {
             "icon": "brand:python",
             "label": "Python"
-          },
-          {
-            "icon": "brand:rust",
-            "label": "Rust"
-          },
-          {
-            "icon": "brand:dart",
-            "label": "Dart"
-          },
-          {
-            "icon": "brand:go",
-            "label": "Go"
-          },
-          {
-            "icon": "brand:typescript",
-            "label": "Typescript"
           }
         ]
       },
@@ -87,8 +88,8 @@
             "label": "Figma"
           },
           {
-            "icon": "brand:krita",
-            "label": "Krita"
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
           }
         ]
       }
@@ -97,12 +98,18 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "static",
       "Acropad",
+      "niri",
       "shell",
-      "niri"
+      "static",
+      "Filelab"
     ],
-    "overrides": {},
+    "overrides": {
+      "Filelab": {
+        "text": "FILELAB is a local-first, offline-first browser Progressive Web App (PWA) for binary inspection, multi-format representa",
+        "icon": "wifi_off"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -127,15 +134,15 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/Lynzpi"
+        "url": "https://t.me/"
       },
       {
-        "icon": "brand:gmail",
-        "url": "https://mail.google.com/mail/?view=cm&fs=1&to=c.cropiropi@gmail.com"
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
       },
       {
-        "icon": "brand:instagram",
-        "url": "https://www.instagram.com/cyorinlyn?cnvx=MW5uYmJieXJ0b2RyOA=="
+        "icon": "brand:x",
+        "url": "https://x.com/"
       }
     ],
     "variant": "chip",
@@ -143,6 +150,19 @@
     "card": true
   },
   "buttons": {
-    "items": []
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
   }
 }
