@@ -14,6 +14,8 @@
 
 <a href="https://github.com/Ccropiropi/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-shell-dark.svg"><img src="assets/project-shell-light.svg" width="49%" alt="shell"></picture></a>&nbsp;<a href="https://github.com/Ccropiropi/static"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-static-dark.svg"><img src="assets/project-static-light.svg" width="49%" alt="static"></picture></a>
 
+<a href="https://github.com/Ccropiropi/Filelab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-filelab-dark.svg"><img src="assets/project-filelab-light.svg" width="49%" alt="Filelab"></picture></a>
+
 <a href="https://metawka.github.io/expressive-profile/?from=Ccropiropi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
