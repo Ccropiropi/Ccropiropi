@@ -25,17 +25,13 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "I build interfaces and small useful tools.",
+    "subtitle": "I build something's",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
         "label": "Earth"
-      },
-      {
-        "icon": "code",
-        "label": "TypeScript · Python"
       }
     ]
   },
@@ -123,7 +119,7 @@
     "items": [
       {
         "icon": "brand:gmail",
-        "url": "mailto:c.cropiropi@gmail.com"
+        "url": "https://mail.google.com/mail/?view=cm&to=c.cropiropi%40gmail.com"
       },
       {
         "icon": "brand:telegram",
