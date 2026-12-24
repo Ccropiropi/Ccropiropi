@@ -96,20 +96,9 @@
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "Acropad",
-      "niri",
-      "shell",
-      "static",
-      "Filelab"
-    ],
-    "overrides": {
-      "Filelab": {
-        "text": "FILELAB is a local-first, offline-first browser Progressive Web App (PWA) for binary inspection, multi-format representa",
-        "icon": "wifi_off"
-      }
-    },
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -133,16 +122,16 @@
   "socials": {
     "items": [
       {
+        "icon": "brand:gmail",
+        "url": "mailto:c.cropiropi@gmail.com"
+      },
+      {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/Lynzpi"
       },
       {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/cyorinlyn/"
       }
     ],
     "variant": "chip",
